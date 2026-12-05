@@ -21,3 +21,7 @@ Thumbs.db
 # staging dir. Both are local-only and safe to delete outright.
 _to_delete/
 _xfer/
+
+# Build leftovers (fleet standard gitignore)
+*.tsbuildinfo
+vite.config.*.timestamp-*
